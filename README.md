@@ -123,3 +123,4 @@ de lotes.
 - **Una imagen específica no se detecta bien**: el documento debe ocupar
   una porción significativa de la foto y tener sus 4 bordes visibles; si
   no se detecta, la app usa la foto completa en vez de fallar.
+# docscan
