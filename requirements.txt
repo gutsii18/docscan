@@ -1,0 +1,7 @@
+# Usamos la variante "headless": opencv-python (normal) incluye sus propios
+# plugins de Qt que entran en conflicto con PySide6 y pueden impedir que la
+# interfaz arranque. headless no trae GUI propia de OpenCV, que no usamos.
+opencv-python-headless>=4.9.0
+numpy>=1.26.0
+Pillow>=10.2.0
+PySide6>=6.6.0

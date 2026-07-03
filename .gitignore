@@ -1,0 +1,27 @@
+# Entornos virtuales
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Configuracion local del usuario (se regenera automaticamente)
+config/user_config.json
+
+# Logs y salidas generadas en tiempo de ejecucion
+logs/*.log
+logs/*.log.*
+logs/*.csv
+output/*
+!output/.gitkeep
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
